@@ -34,6 +34,43 @@ npm install
 npm run dev
 ```
 
+## Linux (Debian / Ubuntu / Kali)
+
+Tested on:
+
+- Debian
+- Ubuntu
+- Kali Linux
+
+Quick start:
+
+```bash
+git clone https://github.com/0xchou00/website.git
+cd website
+git checkout fix/linux-compatibility
+chmod +x setup.sh run.sh
+./setup.sh
+./run.sh
+```
+
+Manual flow:
+
+```bash
+sudo apt-get update
+sudo apt-get install -y nodejs npm
+npm install
+npm run dev -- --host 0.0.0.0
+```
+
+Common errors:
+
+- `npm: command not found`
+  - install Node/npm with `sudo apt-get install -y nodejs npm`
+- `node_modules is missing`
+  - run `./setup.sh` or `npm install`
+- `Port 5173 is already in use`
+  - run `npm run dev -- --host 0.0.0.0 --port 5174`
+
 ## Build
 
 ```bash
